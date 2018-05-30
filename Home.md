@@ -5,4 +5,4 @@ This part is made with arduino code that runs on a Wifi Kit 8 board made by Helt
 Its sections are:
 * [main program]()
 * [Bluetooth Low Energy management](https://github.com/ste93/wifi_kit_8_ble_send_sensor_data/wiki/ble_send_data)
-* [sensor data management]()
+* [sensor data retriever](https://github.com/ste93/wifi_kit_8_ble_send_sensor_data/wiki/sensor_data_management)
